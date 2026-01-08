@@ -1,0 +1,28 @@
+{
+  "workspace_tier": "versioned",
+  "workspace_version": "2.46.0",
+  "last_updated": "2026-01-08T19:23:00Z",
+  "project": {
+    "name": "agentic-ticket-templates",
+    "type": "documentation",
+    "description": "Templates and guides for creating effective agentic tickets"
+  },
+  "domain": {
+    "primary": "documentation",
+    "secondary": ["templates", "project-management", "agentic-workflows"],
+    "description": "Template repository for agentic ticket creation and management"
+  },
+  "commit_format": {
+    "type": "project-specific",
+    "format": "[Type]: Description",
+    "types": ["Feature", "Fix", "Docs", "Chore", "Refactor"],
+    "version_bump_triggers": {
+      "Feature": "minor",
+      "Fix": "patch",
+      "Docs": "patch",
+      "Chore": "patch",
+      "Refactor": "patch"
+    }
+  },
+  "notes": "Using versioned tier for automatic version management with template releases"
+}

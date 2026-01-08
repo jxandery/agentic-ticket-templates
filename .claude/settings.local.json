@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/jyeh/claude-projects/claude-workspace/templates/**)",
+      "Read(//Users/jyeh/claude-projects/claude-workspace/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
