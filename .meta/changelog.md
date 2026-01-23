@@ -5,6 +5,24 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] - 2026-01-23
+
+[Detailed changelog](changelogs/1.2.0.md)
+
+### Added
+- Three comprehensive self-contained Cursor commands for agentic workflows
+- Unified ticket generation command with complete templates and guidance
+- Discovery-to-plan workflow command for transforming requirements
+- AI vs human decision guide with quick assessment tools
+- Claude Code commands for prompt analysis (auto-generated)
+
+### Changed
+- Consolidated multiple templates into self-contained commands
+
+### Removed
+- Epic decomposition template (functionality integrated into discovery-to-plan)
+- Size estimation guide (sizing guidance incorporated into ticket generation)
+
 ## [1.1.0] - 2026-01-08
 
 [Detailed changelog](changelogs/1.1.0.md)
